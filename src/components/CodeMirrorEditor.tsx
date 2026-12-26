@@ -37,7 +37,7 @@ export interface EditorDiagnostic {
   message: string;
 }
 
-const antigravityTheme = EditorView.theme(
+const darkEditorTheme = EditorView.theme(
   {
     "&": {
       color: "#ededed",
@@ -48,71 +48,158 @@ const antigravityTheme = EditorView.theme(
       height: "100%",
     },
     ".cm-content": {
-      caretColor: "#4c8bf5",
+      caretColor: "#5e97f6",
       padding: "10px 0",
     },
     ".cm-cursor, .cm-dropCursor": {
-      borderLeftColor: "#4c8bf5",
+      borderLeftColor: "#5e97f6",
       borderLeftWidth: "2px",
     },
     "&.cm-focused .cm-selectionBackground, .cm-selectionBackground, .cm-content ::selection":
       {
-        backgroundColor: "rgba(76, 139, 245, 0.28)",
+        backgroundColor: "rgba(94, 151, 246, 0.28)",
       },
     ".cm-activeLine": {
       backgroundColor: "rgba(255, 255, 255, 0.03)",
     },
     ".cm-gutters": {
-      backgroundColor: "#0b0d12",
-      color: "#5c6578",
-      borderRight: "1px solid #1d222e",
+      backgroundColor: "#0f0f10",
+      color: "#6b7078",
+      borderRight: "1px solid rgba(237, 237, 237, 0.08)",
       paddingRight: "6px",
     },
     ".cm-activeLineGutter": {
       backgroundColor: "rgba(255, 255, 255, 0.04)",
-      color: "#c5cedf",
+      color: "#ededed",
     },
     ".cm-scroller": {
       overflow: "auto",
       lineHeight: "1.6",
     },
     ".cm-panels": {
-      backgroundColor: "#141821",
-      color: "#e8ecf4",
-      borderBottom: "1px solid #232834",
+      backgroundColor: "#141415",
+      color: "#ededed",
+      borderBottom: "1px solid rgba(237, 237, 237, 0.08)",
     },
     ".cm-textfield": {
-      backgroundColor: "#0b0d12",
-      border: "1px solid #32394a",
-      color: "#e8ecf4",
+      backgroundColor: "#0f0f10",
+      border: "1px solid rgba(237, 237, 237, 0.14)",
+      color: "#ededed",
       borderRadius: "4px",
     },
     ".cm-button": {
       backgroundImage: "none",
-      backgroundColor: "#1e2432",
-      border: "1px solid #32394a",
-      color: "#e8ecf4",
+      backgroundColor: "#232325",
+      border: "1px solid rgba(237, 237, 237, 0.14)",
+      color: "#ededed",
       borderRadius: "4px",
     },
     ".cm-tooltip": {
-      backgroundColor: "#151820",
-      border: "1px solid #32394a",
-      color: "#e8ecf4",
+      backgroundColor: "#19191b",
+      border: "1px solid rgba(237, 237, 237, 0.14)",
+      color: "#ededed",
     },
   },
   { dark: true }
 );
 
-const antigravityHighlight = HighlightStyle.define([
+const lightEditorTheme = EditorView.theme(
+  {
+    "&": {
+      color: "#171717",
+      backgroundColor: "#ffffff",
+      fontSize: "12.5px",
+      fontFamily:
+        '"JetBrains Mono", "Cascadia Code", "Fira Code", Consolas, monospace',
+      height: "100%",
+    },
+    ".cm-content": {
+      caretColor: "#2563eb",
+      padding: "10px 0",
+    },
+    ".cm-cursor, .cm-dropCursor": {
+      borderLeftColor: "#2563eb",
+      borderLeftWidth: "2px",
+    },
+    "&.cm-focused .cm-selectionBackground, .cm-selectionBackground, .cm-content ::selection":
+      {
+        backgroundColor: "rgba(37, 99, 235, 0.18)",
+      },
+    ".cm-activeLine": {
+      backgroundColor: "rgba(23, 23, 23, 0.03)",
+    },
+    ".cm-gutters": {
+      backgroundColor: "#f7f7f8",
+      color: "#737373",
+      borderRight: "1px solid rgba(23, 23, 23, 0.09)",
+      paddingRight: "6px",
+    },
+    ".cm-activeLineGutter": {
+      backgroundColor: "rgba(23, 23, 23, 0.04)",
+      color: "#171717",
+    },
+    ".cm-scroller": {
+      overflow: "auto",
+      lineHeight: "1.6",
+    },
+    ".cm-panels": {
+      backgroundColor: "#f4f4f5",
+      color: "#171717",
+      borderBottom: "1px solid rgba(23, 23, 23, 0.09)",
+    },
+    ".cm-textfield": {
+      backgroundColor: "#ffffff",
+      border: "1px solid rgba(23, 23, 23, 0.16)",
+      color: "#171717",
+      borderRadius: "4px",
+    },
+    ".cm-button": {
+      backgroundImage: "none",
+      backgroundColor: "#ececef",
+      border: "1px solid rgba(23, 23, 23, 0.16)",
+      color: "#171717",
+      borderRadius: "4px",
+    },
+    ".cm-tooltip": {
+      backgroundColor: "#ffffff",
+      border: "1px solid rgba(23, 23, 23, 0.14)",
+      color: "#171717",
+    },
+  },
+  { dark: false }
+);
+
+const darkHighlight = HighlightStyle.define([
   { tag: [tags.keyword, tags.controlKeyword, tags.operatorKeyword], color: "#c678dd" },
   { tag: [tags.string, tags.special(tags.string)], color: "#98c379" },
   { tag: [tags.number, tags.bool, tags.null], color: "#d19a66" },
   { tag: [tags.function(tags.variableName), tags.labelName], color: "#61afef" },
   { tag: [tags.typeName, tags.className, tags.namespace], color: "#e5c07b" },
-  { tag: [tags.comment], color: "#5c6370", fontStyle: "italic" },
+  { tag: [tags.comment], color: "#6c727f", fontStyle: "italic" },
   { tag: [tags.propertyName, tags.attributeName], color: "#e06c75" },
   { tag: [tags.punctuation, tags.operator], color: "#abb2bf" },
 ]);
+
+const lightHighlight = HighlightStyle.define([
+  { tag: [tags.keyword, tags.controlKeyword, tags.operatorKeyword], color: "#7c3aed" },
+  { tag: [tags.string, tags.special(tags.string)], color: "#15803d" },
+  { tag: [tags.number, tags.bool, tags.null], color: "#b45309" },
+  { tag: [tags.function(tags.variableName), tags.labelName], color: "#1d4ed8" },
+  { tag: [tags.typeName, tags.className, tags.namespace], color: "#0f766e" },
+  { tag: [tags.comment], color: "#737373", fontStyle: "italic" },
+  { tag: [tags.propertyName, tags.attributeName], color: "#be123c" },
+  { tag: [tags.punctuation, tags.operator], color: "#525252" },
+]);
+
+function getIsLightTheme() {
+  return document.documentElement.dataset.theme === "light";
+}
+
+function buildThemeExtensions(isLight: boolean) {
+  return isLight
+    ? [lightEditorTheme, syntaxHighlighting(lightHighlight)]
+    : [darkEditorTheme, syntaxHighlighting(darkHighlight)];
+}
 
 function languageForPath(path: string) {
   const ext = path.split(".").pop()?.toLowerCase() ?? "";
@@ -166,6 +253,7 @@ export function CodeMirrorEditor({
   const onChangeRef = useRef(onChange);
   const onSaveRef = useRef(onSave);
   const diagCompartmentRef = useRef(new Compartment());
+  const themeCompartmentRef = useRef(new Compartment());
   const internalUpdateRef = useRef(false);
 
   onChangeRef.current = onChange;
@@ -210,8 +298,7 @@ export function CodeMirrorEditor({
         highlightSelectionMatches(),
         lintGutter(),
         diagCompartmentRef.current.of(buildLintExt(diagnostics)),
-        antigravityTheme,
-        syntaxHighlighting(antigravityHighlight),
+        themeCompartmentRef.current.of(buildThemeExtensions(getIsLightTheme())),
         languageForPath(path),
         keymap.of([
           {
@@ -260,6 +347,24 @@ export function CodeMirrorEditor({
       });
     }
   }, [value]);
+
+  // Live-react to data-theme changes (System / Light / Dark)
+  useEffect(() => {
+    const observer = new MutationObserver(() => {
+      const view = viewRef.current;
+      if (!view) return;
+      view.dispatch({
+        effects: themeCompartmentRef.current.reconfigure(
+          buildThemeExtensions(getIsLightTheme())
+        ),
+      });
+    });
+    observer.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ["data-theme"],
+    });
+    return () => observer.disconnect();
+  }, []);
 
   // Update diagnostics compartment dynamically
   useEffect(() => {
@@ -315,7 +420,7 @@ export function CodeMirrorEditor({
         borderRadius: 10,
         overflow: "hidden",
         border: "1px solid var(--border-subtle)",
-        background: "#0b0d12",
+        background: "var(--bg-card)",
       }}
     />
   );
