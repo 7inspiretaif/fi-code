@@ -1,6 +1,6 @@
 [package]
 name = "fi-code"
-version = "0.1.0"
+version = "0.1.1"
 description = "FI Code — Local AI Coding Agent powered by Rust and Ollama"
 authors = ["FI Code"]
 edition = "2021"
