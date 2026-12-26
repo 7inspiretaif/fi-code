@@ -8,7 +8,7 @@
 
 Run a full coding workbench on your own machine — no cloud API keys, no subscriptions, full workspace control.
 
-[![Release](https://img.shields.io/github/v/release/7inspiretaif/fi-code?label=release&style=flat-square)](https://github.com/7inspiretaif/fi-code/releases)
+[![Release](https://img.shields.io/github/v/release/7inspiretaif/fi-code?sort=date&label=release&style=flat-square)](https://github.com/7inspiretaif/fi-code/releases)
 [![Build](https://img.shields.io/github/actions/workflow/status/7inspiretaif/fi-code/release.yml?branch=main&label=windows%20build&style=flat-square)](https://github.com/7inspiretaif/fi-code/actions)
 [![Stack](https://img.shields.io/badge/stack-Tauri%202%20%7C%20Rust%20%7C%20React%20%7C%20Ollama-19191b?style=flat-square)](#architecture)
 
@@ -20,13 +20,15 @@ Run a full coding workbench on your own machine — no cloud API keys, no subscr
 
 ## Preview
 
-### IDE Workbench — CodeMirror 6, PTY Terminal & FI Agent
-![FI Code IDE Workbench](docs/previews/ide-workbench.jpg)
+### IDE Workbench (Dark & Light)
+| Dark | Light |
+| --- | --- |
+| ![FI Code IDE Workbench — Dark](docs/previews/workbench-dark.png) | ![FI Code IDE Workbench — Light](docs/previews/workbench-light.png) |
 
-### Settings — Graphite Theme (System / Light / Dark), Local RAG & Animations
-![FI Code Settings](docs/previews/settings-ui.jpg)
-
-> *Preview visuals represent the FI Code graphite workspace UI. You can replace files in `docs/previews/` with fresh captures from your local build at any time.*
+### Settings (Dark & Light)
+| Dark | Light |
+| --- | --- |
+| ![FI Code Settings — Dark](docs/previews/settings-dark.png) | ![FI Code Settings — Light](docs/previews/settings-light.png) |
 
 ---
 
