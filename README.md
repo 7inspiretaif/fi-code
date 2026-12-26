@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/brand/fi-code-mark.svg" alt="FI Code" width="84" height="84" />
+
 # FI Code
 
 **Local autonomous AI coding IDE built with Rust, Tauri 2, React, SQLite, and Ollama.**

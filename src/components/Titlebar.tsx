@@ -52,7 +52,27 @@ export function Titlebar() {
           style={{ cursor: "pointer" }}
           onClick={() => setActivePage("chat")}
         >
-          <div className="ag-logo-mark">Λ</div>
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 256 256"
+            fill="none"
+            aria-hidden="true"
+            style={{ flexShrink: 0 }}
+          >
+            <rect
+              x="8"
+              y="8"
+              width="240"
+              height="240"
+              rx="52"
+              fill="#111113"
+              stroke="rgba(237,237,237,0.16)"
+              strokeWidth="8"
+            />
+            <path d="M68 68H156V96H98V118H144V146H98V188H68V68Z" fill="#EDEDED" />
+            <rect x="166" y="68" width="28" height="120" rx="4" fill="#5E97F6" />
+          </svg>
           <span>FI Code</span>
         </div>
 
